@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishnuvardhan Reddy Chintamreddy — AI/ML Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Vishnuvardhan Reddy Chintamreddy — AI/ML Engineer specializing in Deep Learning, NLP, Computer Vision, and Generative AI." />
+  <meta property="og:title" content="Vishnuvardhan Reddy — AI/ML Engineer" />
+  <meta property="og:description" content="AI/ML Engineer portfolio — Deep Learning, NLP, Computer Vision, and Generative AI projects." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===================== RACING LIGHTS START SEQUENCE ===================== -->
+  <div id="racing-lights-overlay" class="racing-lights-overlay">
+    <div class="lights-container">
+      <div class="light" data-index="0"></div>
+      <div class="light" data-index="1"></div>
+      <div class="light" data-index="2"></div>
+      <div class="light" data-index="3"></div>
+      <div class="light" data-index="4"></div>
+    </div>
+    <p class="lights-text">LIGHTS OUT AND AWAY WE GO!</p>
+  </div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-v">V</span><span class="logo-dot">.</span><span class="logo-r">R</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle" title="Toggle theme">
+        <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20"><path d="M12 3V1m0 22v-2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42M12 7a5 5 0 100 10 5 5 0 000-10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20"><path d="M21 12.79A9 9 0 1111.21 3a7 7 0 109.79 9.79z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== MOBILE MENU ===================== -->
+  <div class="mobile-menu-overlay" id="mobile-menu-overlay"></div>
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ===================== SECTION: HOME / HERO ===================== -->
+  <section id="home" class="hero-section">
+    <div class="hero-bg-elements">
+      <div class="racing-stripe stripe-1"></div>
+      <div class="racing-stripe stripe-2"></div>
+      <div class="racing-stripe stripe-3"></div>
+      <div class="grid-overlay"></div>
+      <div class="floating-car">
+        <svg viewBox="0 0 200 60" class="f1-car-svg">
+          <path d="M20 45 Q25 25 60 20 L120 18 Q140 16 155 20 L175 28 Q185 32 185 38 L185 42 Q185 48 175 48 L30 48 Q20 48 20 45Z" fill="var(--f1-red)" opacity="0.6"/>
+          <circle cx="55" cy="48" r="8" fill="var(--text-secondary)" opacity="0.4"/>
+          <circle cx="155" cy="48" r="8" fill="var(--text-secondary)" opacity="0.4"/>
+        </svg>
+      </div>
+    </div>
+    <div class="hero-content anim-element" data-anim="fade-up">
+      <div class="hero-badge">AI / ML ENGINEER</div>
+      <h1 class="hero-title">
+        <span class="hero-firstname">Vishnuvardhan</span>
+        <span class="hero-lastname">Reddy <span class="accent-text">Chintamreddy</span></span>
+      </h1>
+      <p class="hero-subtitle">Specializing in Deep Learning, NLP, Computer Vision &amp; Generative AI</p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="6">0</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="3">0</span>
+          <span class="stat-label">Years Exp</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="96">0</span>
+          <span class="stat-label">% Top Accuracy</span>
+        </div>
+      </div>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ===================== CHECKERED DIVIDER ===================== -->
+  <div class="checkered-divider"></div>
+
+  <!-- ===================== SECTION: ABOUT ===================== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <h2 class="section-title anim-element" data-anim="fade-up">About Me</h2>
+      <div class="about-grid anim-element" data-anim="fade-up">
+        <div class="about-text">
+          <p>I'm an AI/ML Engineer passionate about building intelligent systems that solve real-world problems. With expertise spanning <strong>Deep Learning</strong>, <strong>Natural Language Processing</strong>, <strong>Computer Vision</strong>, and <strong>Generative AI</strong>, I create solutions that push the boundaries of what's possible.</p>
+          <p>Currently pursuing my <strong>MS in Computer Science</strong> with a concentration in AI/ML at <strong>Pace University, NYC</strong>, I combine academic rigor with hands-on engineering experience to deliver production-ready AI solutions.</p>
+        </div>
+        <div class="about-dashboard">
+          <div class="dashboard-card card-3d">
+            <div class="dashboard-icon">🧠</div>
+            <h3>Deep Learning</h3>
+            <p>TensorFlow, PyTorch, CNNs, Transformers</p>
+          </div>
+          <div class="dashboard-card card-3d">
+            <div class="dashboard-icon">💬</div>
+            <h3>NLP & Gen AI</h3>
+            <p>LangChain, Hugging Face, BERT, LLMs</p>
+          </div>
+          <div class="dashboard-card card-3d">
+            <div class="dashboard-icon">👁️</div>
+            <h3>Computer Vision</h3>
+            <p>ResNet, DenseNet, VGG, Image Classification</p>
+          </div>
+          <div class="dashboard-card card-3d">
+            <div class="dashboard-icon">📊</div>
+            <h3>Data Science</h3>
+            <p>scikit-learn, XGBoost, Statistical Modeling</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="racing-stripe-divider"></div>
+
+  <!-- ===================== SECTION: PROJECTS ===================== -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <h2 class="section-title anim-element" data-anim="fade-up">Projects</h2>
+      <p class="section-subtitle anim-element" data-anim="fade-up">Championship-worthy builds from concept to deployment</p>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card card-3d anim-element" data-anim="fade-up">
+          <div class="project-position">P1</div>
+          <div class="project-header">
+            <span class="project-category">Generative AI</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-title">AI-Powered Health Assistant</h3>
+          <p class="project-desc">Built an AI-based symptom analyzer using semantic embeddings, RAG techniques, and neural networks for disease prediction. Integrated medical knowledge graphs and conversational interfaces for real-time health recommendations.</p>
+          <div class="project-tech">
+            <span>LangChain</span><span>Gemini AI</span><span>ChromaDB</span><span>RAG</span>
+          </div>
+          <div class="project-highlight">
+            <span class="highlight-badge">🏆 Kaggle Capstone</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card card-3d anim-element" data-anim="fade-up">
+          <div class="project-position">P2</div>
+          <div class="project-header">
+            <span class="project-category">Healthcare</span>
+            <span class="project-year">2023</span>
+          </div>
+          <h3 class="project-title">Medical Imaging Classification</h3>
+          <p class="project-desc">Built pipelines to classify CT/X-ray scans with CNNs (ResNet, DenseNet, VGG) and SVM+HOG baseline. Achieved 96% accuracy with DenseNet on lung CT scans; deployed web app for inference.</p>
+          <div class="project-tech">
+            <span>TensorFlow</span><span>PyTorch</span><span>Flask</span><span>Streamlit</span>
+          </div>
+          <div class="project-highlight">
+            <span class="highlight-badge">96% Accuracy</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card card-3d anim-element" data-anim="fade-up">
+          <div class="project-position">P3</div>
+          <div class="project-header">
+            <span class="project-category">E-commerce / Media</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-title">Smart Recommendation System</h3>
+          <p class="project-desc">Designed hybrid recommender: collaborative filtering (SVD, kNN) + neural models (Transformers). Implemented cold-start handling with TF-IDF features; improved Recall@10 by 15% over baseline.</p>
+          <div class="project-tech">
+            <span>scikit-learn</span><span>PyTorch</span><span>Transformers</span><span>SVD</span>
+          </div>
+          <div class="project-highlight">
+            <span class="highlight-badge">+15% Recall@10</span>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card card-3d anim-element" data-anim="fade-up">
+          <div class="project-position">P4</div>
+          <div class="project-header">
+            <span class="project-category">Finance & Cybersecurity</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-title">Fraud & Anomaly Detection</h3>
+          <p class="project-desc">Engineered fraud/intrusion detection pipeline using Isolation Forest, One-Class SVM, Autoencoders, XGBoost. Handled class imbalance with SMOTE and cost-sensitive learning.</p>
+          <div class="project-tech">
+            <span>XGBoost</span><span>Autoencoders</span><span>SMOTE</span><span>scikit-learn</span>
+          </div>
+          <div class="project-highlight">
+            <span class="highlight-badge">98% Recall</span>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card card-3d anim-element" data-anim="fade-up">
+          <div class="project-position">P5</div>
+          <div class="project-header">
+            <span class="project-category">Customer Service AI</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-title">NLP Chatbot & Sentiment Analyzer</h3>
+          <p class="project-desc">Developed sentiment models from Logistic Regression + TF-IDF to LSTM/BERT/DistilBERT; trained on IMDb & Twitter datasets. Achieved 94% F1; deployed as REST API.</p>
+          <div class="project-tech">
+            <span>NLTK</span><span>PyTorch</span><span>Hugging Face</span><span>DistilBERT</span>
+          </div>
+          <div class="project-highlight">
+            <span class="highlight-badge">94% F1 Score</span>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card card-3d anim-element" data-anim="fade-up">
+          <div class="project-position">P6</div>
+          <div class="project-header">
+            <span class="project-category">Finance & Operations</span>
+            <span class="project-year">2025</span>
+          </div>
+          <h3 class="project-title">Time Series Forecasting</h3>
+          <p class="project-desc">Forecasted stock prices, sales, and energy demand with ARIMA, Prophet, and LSTM/Transformer models. Visualized confidence intervals and drift; reduced MAE by 20%.</p>
+          <div class="project-tech">
+            <span>Prophet</span><span>LSTM</span><span>Statsmodels</span><span>PyTorch</span>
+          </div>
+          <div class="project-highlight">
+            <span class="highlight-badge">-20% MAE</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="checkered-divider"></div>
+
+  <!-- ===================== SECTION: SKILLS ===================== -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <h2 class="section-title anim-element" data-anim="fade-up">Skills</h2>
+      <p class="section-subtitle anim-element" data-anim="fade-up">Performance metrics from the engineering pit wall</p>
+
+      <div class="skills-grid anim-element" data-anim="fade-up">
+        <!-- Skill Gauges -->
+        <div class="skill-gauge-card card-3d">
+          <div class="gauge-container">
+            <svg viewBox="0 0 120 120" class="gauge-svg">
+              <circle cx="60" cy="60" r="54" class="gauge-bg"/>
+              <circle cx="60" cy="60" r="54" class="gauge-fill" data-percent="95" style="--percent: 95"/>
+            </svg>
+            <span class="gauge-value">95%</span>
+          </div>
+          <h4>Python</h4>
+        </div>
+
+        <div class="skill-gauge-card card-3d">
+          <div class="gauge-container">
+            <svg viewBox="0 0 120 120" class="gauge-svg">
+              <circle cx="60" cy="60" r="54" class="gauge-bg"/>
+              <circle cx="60" cy="60" r="54" class="gauge-fill" data-percent="90" style="--percent: 90"/>
+            </svg>
+            <span class="gauge-value">90%</span>
+          </div>
+          <h4>TensorFlow / PyTorch</h4>
+        </div>
+
+        <div class="skill-gauge-card card-3d">
+          <div class="gauge-container">
+            <svg viewBox="0 0 120 120" class="gauge-svg">
+              <circle cx="60" cy="60" r="54" class="gauge-bg"/>
+              <circle cx="60" cy="60" r="54" class="gauge-fill" data-percent="88" style="--percent: 88"/>
+            </svg>
+            <span class="gauge-value">88%</span>
+          </div>
+          <h4>NLP & LLMs</h4>
+        </div>
+
+        <div class="skill-gauge-card card-3d">
+          <div class="gauge-container">
+            <svg viewBox="0 0 120 120" class="gauge-svg">
+              <circle cx="60" cy="60" r="54" class="gauge-bg"/>
+              <circle cx="60" cy="60" r="54" class="gauge-fill" data-percent="85" style="--percent: 85"/>
+            </svg>
+            <span class="gauge-value">85%</span>
+          </div>
+          <h4>Computer Vision</h4>
+        </div>
+
+        <div class="skill-gauge-card card-3d">
+          <div class="gauge-container">
+            <svg viewBox="0 0 120 120" class="gauge-svg">
+              <circle cx="60" cy="60" r="54" class="gauge-bg"/>
+              <circle cx="60" cy="60" r="54" class="gauge-fill" data-percent="82" style="--percent: 82"/>
+            </svg>
+            <span class="gauge-value">82%</span>
+          </div>
+          <h4>Cloud & DevOps</h4>
+        </div>
+
+        <div class="skill-gauge-card card-3d">
+          <div class="gauge-container">
+            <svg viewBox="0 0 120 120" class="gauge-svg">
+              <circle cx="60" cy="60" r="54" class="gauge-bg"/>
+              <circle cx="60" cy="60" r="54" class="gauge-fill" data-percent="80" style="--percent: 80"/>
+            </svg>
+            <span class="gauge-value">80%</span>
+          </div>
+          <h4>Web Development</h4>
+        </div>
+      </div>
+
+      <!-- Tech Stack List -->
+      <div class="tech-stack anim-element" data-anim="fade-up">
+        <h3>Tech Stack</h3>
+        <div class="tech-tags">
+          <span>Python</span><span>TensorFlow</span><span>PyTorch</span><span>LangChain</span>
+          <span>Hugging Face</span><span>scikit-learn</span><span>XGBoost</span><span>OpenCV</span>
+          <span>NLTK</span><span>Pandas</span><span>NumPy</span><span>SQL</span>
+          <span>React</span><span>Node.js</span><span>Flask</span><span>Streamlit</span>
+          <span>AWS</span><span>Docker</span><span>Git</span><span>MongoDB</span>
+          <span>ChromaDB</span><span>Gemini AI</span><span>BERT</span><span>GPT</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="racing-stripe-divider"></div>
+
+  <!-- ===================== SECTION: EDUCATION ===================== -->
+  <section id="education" class="section education-section">
+    <div class="container">
+      <h2 class="section-title anim-element" data-anim="fade-up">Education</h2>
+
+      <div class="timeline anim-element" data-anim="fade-up">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content card-3d">
+            <div class="timeline-date">June 2025</div>
+            <h3>MS in Computer Science</h3>
+            <h4>Pace University, Seidenberg School of CSIS</h4>
+            <p class="timeline-location">New York City, NY</p>
+            <p>Concentration: AI/ML | <strong>GPA: 3.74</strong></p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content card-3d">
+            <div class="timeline-date">June 2023</div>
+            <h3>Bachelor's in Computer Science & Engineering</h3>
+            <h4>Madanapalle Institute of Technology and Science</h4>
+            <p class="timeline-location">Madanapalle, Andhra Pradesh, India</p>
+            <p>Concentration: ML | <strong>GPA: 8.1</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="checkered-divider"></div>
+
+  <!-- ===================== SECTION: EXPERIENCE ===================== -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <h2 class="section-title anim-element" data-anim="fade-up">Experience</h2>
+
+      <div class="timeline anim-element" data-anim="fade-up">
+        <div class="timeline-item">
+          <div class="timeline-marker active"></div>
+          <div class="timeline-content card-3d">
+            <div class="timeline-date">Current</div>
+            <h3>Graduate Research Assistant</h3>
+            <h4>Pace University</h4>
+            <p>Conducting research in AI/ML, developing models and contributing to academic publications in deep learning and NLP.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content card-3d">
+            <div class="timeline-date">Previous</div>
+            <h3>Software Engineer</h3>
+            <h4>Industry Experience</h4>
+            <p>Developed production-grade software solutions, collaborated with cross-functional teams, and implemented scalable backend systems.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content card-3d">
+            <div class="timeline-date">Earlier</div>
+            <h3>Data Science Intern</h3>
+            <h4>Industry Experience</h4>
+            <p>Applied machine learning techniques to real-world data problems, built analytical pipelines, and delivered insights to stakeholders.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="racing-stripe-divider"></div>
+
+  <!-- ===================== SECTION: CONTACT ===================== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title anim-element" data-anim="fade-up">Contact</h2>
+      <p class="section-subtitle anim-element" data-anim="fade-up">Let's connect and build something amazing together</p>
+
+      <div class="contact-grid anim-element" data-anim="fade-up">
+        <div class="contact-info">
+          <div class="contact-card card-3d">
+            <div class="contact-icon">📧</div>
+            <h4>Email</h4>
+            <a href="mailto:vishnuvardhan@example.com">vishnuvardhan@example.com</a>
+          </div>
+          <div class="contact-card card-3d">
+            <div class="contact-icon">💼</div>
+            <h4>LinkedIn</h4>
+            <a href="https://linkedin.com/in/vishnuvardhan" target="_blank" rel="noopener">linkedin.com/in/vishnuvardhan</a>
+          </div>
+          <div class="contact-card card-3d">
+            <div class="contact-icon">🐙</div>
+            <h4>GitHub</h4>
+            <a href="https://github.com/vishnuvardhan" target="_blank" rel="noopener">github.com/vishnuvardhan</a>
+          </div>
+        </div>
+        <form class="contact-form card-3d" id="contact-form" onsubmit="handleContactForm(event)">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="checkered-divider"></div>
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="logo-v">V</span><span class="logo-dot">.</span><span class="logo-r">R</span>
+      </div>
+      <p class="footer-tagline">Engineered with passion. Driven by data.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/vishnuvardhan" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" fill="currentColor"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/vishnuvardhan" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="24" height="24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="currentColor"/></svg>
+        </a>
+      </div>
+      <p class="footer-copy">&copy; 2025 Vishnuvardhan Reddy Chintamreddy. All rights reserved.</p>
+    </div>
+    <div class="finish-line"></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
